@@ -265,16 +265,15 @@ img { display: block; max-width: 100%; height: auto; }
   background-repeat: no-repeat;
 }
 
-/* 朱砂红符头：落在第三线上 */
-.notehead {
+/* 朱砂红八分音符：符头落在第三线上，符杆朝上，带符尾 */
+.note {
   position: absolute;
-  top: 48px;
+  top: 0;
   left: 42%;
-  transform: translate(-50%, -50%) rotate(-12deg);
-  width: 26px;
-  height: 19px;
-  background: var(--accent);
-  border-radius: 50%;
+  width: 80px;
+  height: 90px;
+  color: var(--accent);
+  transform: translateX(-50%);
 }
 
 /* 频谱条：页面唯一的常驻动画 */
@@ -672,7 +671,7 @@ img { display: block; max-width: 100%; height: auto; }
 
   .hero-visual { height: 180px; margin-top: 2rem; }
   .staff { height: 85px; background-size: 100% 85px; }
-  .notehead { top: 34px; }
+  .note { width: 56px; height: 63px; }
 
   .hero-board { grid-template-columns: 1fr; gap: 1.4rem; }
 
