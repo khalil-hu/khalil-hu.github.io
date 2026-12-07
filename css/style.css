@@ -373,13 +373,6 @@ img { display: block; max-width: 100%; height: auto; }
 
 /* ---------- 教育背景 ---------- */
 
-.resume-intent {
-  margin: -1.6rem 0 2.4rem;
-  font-family: var(--mono);
-  font-size: 0.85rem;
-  color: var(--muted);
-}
-
 .edu-main h3 {
   font-family: var(--serif);
   font-weight: 700;
